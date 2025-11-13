@@ -1,0 +1,37 @@
+@font-face {
+  font-family: cdsht;
+  font-style: normal;
+  font-weight: normal;
+  src: url('@/styles/font/MCDS-Demibold.ttf');
+}
+@font-face {
+  font-family: cdsht-light;
+  font-style: normal;
+  font-weight: 300;
+  src: url('@/styles/font/CDSHT-light.ttf');
+}
+@font-face {
+  font-family: mcds-normal;
+  font-style: normal;
+  font-weight: normal;
+  src: url('@/styles/font/MCDS-Normal.ttf');
+}
+@font-face {
+  font-family: CDSHT-Regular;
+  src: url('@/styles/font/CDSHT-Regular.ttf');
+}
+
+.num-font {
+  //font-family: 'CDSHT-Regular' !important;
+  font-family: cdsht !important;
+}
+.num-font-light {
+  font-family: cdsht-light !important;
+}
+
+.num-font-regular {
+  font-family: CDSHT-Regular !important;
+}
+.semibold-font {
+  font-family: PingFangSC-Semibold, 'PingFang SC';
+}

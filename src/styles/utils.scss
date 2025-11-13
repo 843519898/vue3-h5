@@ -1,0 +1,132 @@
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ellipsis-1 {
+  display: -webkit-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+
+.ellipsis-2 {
+  display: -webkit-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.safe-area-bottom {
+  width: 100%;
+  height: constant(safe-area-inset-bottom); /* iOS 11.0 */
+  height: env(safe-area-inset-bottom); /* iOS 11.2+ */
+}
+
+.fit-cover {
+  object-fit: cover;
+}
+
+.cx-table {
+  width: 100%;
+
+  tr {
+    display: flex;
+
+    th {
+      display: flex;
+      min-height: 40px;
+      padding: 5px 3px;
+      font-family: 'PingFang SC', sans-serif;
+      font-size: 12px;
+      font-weight: normal;
+      color: #828282;
+      background-color: #efefef;
+      flex: 1;
+      align-items: center;
+      justify-content: center;
+    }
+
+    td {
+      display: flex;
+      min-height: 40px;
+      padding: 5px 3px;
+      font-size: 12px;
+      color: #606266;
+      text-align: center;
+      box-sizing: border-box;
+      flex: 1;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+
+  .cx-table-body:nth-of-type(odd) {
+    background: #f9f9f9;
+  }
+}
+
+#nprogress .bar {
+  background: #ff5628 !important;
+}
+#nprogress .peg {
+  box-shadow:
+    0 0 10px #ff5628,
+    0 0 5px #ff5628 !important;
+}
+#nprogress .spinner-icon {
+  border-top-color: #ff5628 !important;
+  border-left-color: #ff5628 !important;
+}
+
+// 快剪项目van组件自定义
+.kj-checkbox-ui {
+  border: 1px solid #f7f8fa;
+  .van-checkbox__icon {
+    background: rgba(255, 255, 255, 0.4);
+    border: none !important;
+    border-radius: 4px;
+  }
+  .van-checkbox__icon .van-icon {
+    //border: 1px solid #F7F8FA!important;
+    border: none !important;
+  }
+}
+
+.safe-area-top {
+  height: env(safe-area-inset-top);
+  /* 或者使用 constant 兼容旧版 iOS */
+  height: constant(safe-area-inset-top);
+}
+
+.van-search-ui {
+  .van-search__content {
+    background: #f7f8fa !important;
+  }
+}
+
+.container-x-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch; /* 启用 iOS 平滑滚动 */
+  padding: 0 !important; /* 强制清除内边距 */
+}
+
+/* 可选：隐藏滚动条（如果需要） */
+.container-x-scroll::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+.container-x-scroll {
+  scrollbar-width: none; /* Firefox */
+}
+
+.kj-checkbox-ui-2 {
+  .van-badge__wrapper {
+    border-radius: 4px;
+  }
+}
